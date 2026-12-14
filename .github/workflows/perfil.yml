@@ -1,0 +1,33 @@
+name: Actualizar actividad del perfil
+
+on:
+  schedule:
+    - cron: "23 6 * * 1" # Lunes a las 06:23 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: actividad-del-perfil
+
+jobs:
+  actualizar:
+    if: github.repository == 'Arnaball/Arnaball' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Consultar los proyectos públicos y generar los gráficos
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/render.py
+      - name: Guardar solo los gráficos que hayan cambiado
+        run: |
+          git add -- assets/actividad*.svg
+          if git diff --cached --quiet -- assets/actividad*.svg; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Actualizar actividad pública" -- assets/actividad*.svg
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"

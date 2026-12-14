@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="526" viewBox="0 0 1200 526" role="img" aria-labelledby="tit desc">
+<title id="tit">6 Proyectos · 54 Commits · 8 Forks · 5 Lenguajes</title>
+<desc id="desc">Portfolio-Arnabal · Astro 98.9%, JavaScript 1.1% / jscamp · HTML 52.3%, CSS 29.4%, JavaScript 18.3% / proyecto-web-alejandro · HTML 74.9%, CSS 25.1% / web-clase-daw · HTML 53.4%, CSS 46.6% / spacex · Astro 60.3%, TypeScript 31.6%, JavaScript 8.1% / webpack_pcs_practice · JavaScript 46.3%, HTML 30.4%, CSS 23.3%</desc>
+<defs><linearGradient id="sky" x2="1" y2=".6"><stop stop-color="#1b1738"/><stop offset="1" stop-color="#0e1227"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="524" rx="21" fill="url(#sky)" stroke="#413961" stroke-width="2"/>
+<text x="158" y="78" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="48" fill="#fff3db" font-weight="700">6</text>
+<text x="158" y="114" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="22" fill="#d0c8e7" font-weight="500">Proyectos</text>
+<rect x="305" y="40" width="2" height="70" rx="0" fill="#383455"/>
+<text x="452" y="78" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="48" fill="#fff3db" font-weight="700">54</text>
+<text x="452" y="114" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="22" fill="#d0c8e7" font-weight="500">Commits</text>
+<rect x="600" y="40" width="2" height="70" rx="0" fill="#383455"/>
+<text x="748" y="78" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="48" fill="#fff3db" font-weight="700">8</text>
+<text x="748" y="114" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="22" fill="#d0c8e7" font-weight="500">Forks</text>
+<rect x="895" y="40" width="2" height="70" rx="0" fill="#383455"/>
+<text x="1042" y="78" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="48" fill="#fff3db" font-weight="700">5</text>
+<text x="1042" y="114" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="22" fill="#d0c8e7" font-weight="500">Lenguajes</text>
+<rect x="46" y="147" width="1108" height="2" rx="0" fill="#37334f"/>
+<rect x="46" y="184" width="16" height="16" rx="4" fill="#ff9d72"/>
+<text x="72" y="199" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="21" fill="#e1def3" font-weight="550">Astro</text>
+<rect x="171" y="184" width="16" height="16" rx="4" fill="#ff758e"/>
+<text x="197" y="199" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="21" fill="#e1def3" font-weight="550">HTML</text>
+<rect x="283" y="184" width="16" height="16" rx="4" fill="#ffdc76"/>
+<text x="309" y="199" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="21" fill="#e1def3" font-weight="550">JavaScript</text>
+<rect x="473" y="184" width="16" height="16" rx="4" fill="#bd9bff"/>
+<text x="499" y="199" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="21" fill="#e1def3" font-weight="550">CSS</text>
+<rect x="572" y="184" width="16" height="16" rx="4" fill="#5ec7ff"/>
+<text x="598" y="199" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="21" fill="#e1def3" font-weight="550">TypeScript</text>
+<text x="1154" y="199" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" fill="#b0afcd" font-weight="500">14/12/2026</text>
+<text x="46" y="244" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#f5f2ff" font-weight="500">Portfolio-Arnabal</text>
+<text x="1154" y="244" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="21" fill="#ff9d72" font-weight="580">Astro  98,9%</text>
+<clipPath id="bar0"><rect x="408" y="229" width="522" height="16" rx="8" fill="#fff"/></clipPath>
+<g clip-path="url(#bar0)"><title>Astro 98.9%, JavaScript 1.1%</title>
+<rect x="408" y="229" width="516.58" height="16" rx="0" fill="#ff9d72"/>
+<rect x="924.26" y="229" width="6.06" height="16" rx="0" fill="#ffdc76"/>
+</g>
+<text x="46" y="291" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#f5f2ff" font-weight="500">jscamp</text>
+<text x="1154" y="291" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="21" fill="#ff758e" font-weight="580">HTML  52,3%</text>
+<clipPath id="bar1"><rect x="408" y="276" width="522" height="16" rx="8" fill="#fff"/></clipPath>
+<g clip-path="url(#bar1)"><title>HTML 52.3%, CSS 29.4%, JavaScript 18.3%</title>
+<rect x="408" y="276" width="273.33" height="16" rx="0" fill="#ff758e"/>
+<rect x="681.01" y="276" width="153.79" height="16" rx="0" fill="#bd9bff"/>
+<rect x="834.47" y="276" width="95.85" height="16" rx="0" fill="#ffdc76"/>
+</g>
+<text x="46" y="338" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#f5f2ff" font-weight="500">proyecto-web-alejandro</text>
+<text x="1154" y="338" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="21" fill="#ff758e" font-weight="580">HTML  74,9%</text>
+<clipPath id="bar2"><rect x="408" y="323" width="522" height="16" rx="8" fill="#fff"/></clipPath>
+<g clip-path="url(#bar2)"><title>HTML 74.9%, CSS 25.1%</title>
+<rect x="408" y="323" width="391.3" height="16" rx="0" fill="#ff758e"/>
+<rect x="798.98" y="323" width="131.34" height="16" rx="0" fill="#bd9bff"/>
+</g>
+<text x="46" y="385" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#f5f2ff" font-weight="500">web-clase-daw</text>
+<text x="1154" y="385" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="21" fill="#ff758e" font-weight="580">HTML  53,4%</text>
+<clipPath id="bar3"><rect x="408" y="370" width="522" height="16" rx="8" fill="#fff"/></clipPath>
+<g clip-path="url(#bar3)"><title>HTML 53.4%, CSS 46.6%</title>
+<rect x="408" y="370" width="279.07" height="16" rx="0" fill="#ff758e"/>
+<rect x="686.75" y="370" width="243.57" height="16" rx="0" fill="#bd9bff"/>
+</g>
+<text x="46" y="432" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#f5f2ff" font-weight="500">spacex</text>
+<text x="1154" y="432" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="21" fill="#ff9d72" font-weight="580">Astro  60,3%</text>
+<clipPath id="bar4"><rect x="408" y="417" width="522" height="16" rx="8" fill="#fff"/></clipPath>
+<g clip-path="url(#bar4)"><title>Astro 60.3%, TypeScript 31.6%, JavaScript 8.1%</title>
+<rect x="408" y="417" width="315.09" height="16" rx="0" fill="#ff9d72"/>
+<rect x="722.77" y="417" width="165.27" height="16" rx="0" fill="#5ec7ff"/>
+<rect x="887.72" y="417" width="42.6" height="16" rx="0" fill="#ffdc76"/>
+</g>
+<text x="46" y="479" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#f5f2ff" font-weight="500">webpack_pcs_practice</text>
+<text x="1154" y="479" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="21" fill="#ffdc76" font-weight="580">JavaScript  46,3%</text>
+<clipPath id="bar5"><rect x="408" y="464" width="522" height="16" rx="8" fill="#fff"/></clipPath>
+<g clip-path="url(#bar5)"><title>JavaScript 46.3%, HTML 30.4%, CSS 23.3%</title>
+<rect x="408" y="464" width="242.01" height="16" rx="0" fill="#ffdc76"/>
+<rect x="649.69" y="464" width="159.01" height="16" rx="0" fill="#ff758e"/>
+<rect x="808.37" y="464" width="121.95" height="16" rx="0" fill="#bd9bff"/>
+</g>
+</svg>
